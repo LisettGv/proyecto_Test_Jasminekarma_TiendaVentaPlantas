@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda de Plantas - Productos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">TiendaVerde</div>
+      <div class="menu">
+        <a data-nav href="index.html">Inicio</a>
+        <a data-nav href="productos.html">Productos</a>
+        <a data-nav href="login.html">Login</a>
+        <span>🛒<span class="badge" id="cart-count">0</span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="split">
+      <section>
+        <h2>Productos</h2>
+        <div id="product-grid" class="grid"></div>
+      </section>
+
+      <aside class="card cart">
+        <h3>Carrito</h3>
+        <div id="cart-items"></div>
+        <div id="cart-empty" class="cart-empty">Tu carrito está vacío.</div>
+        <div class="cart-footer">
+          <span>Total</span>
+          <span id="cart-total">$0</span>
+        </div>
+        <button id="clear-cart" class="btn" style="margin-top:8px;">Vaciar carrito</button>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 TiendaVerde (demo educativa).
+  </footer>
+  <script src="js/app.js"></script>
+  <script src="js/productos.js"></script>
+</body>
+</html>
